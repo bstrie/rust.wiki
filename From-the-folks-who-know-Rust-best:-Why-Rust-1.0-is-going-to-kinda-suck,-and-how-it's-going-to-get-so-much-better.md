@@ -4,6 +4,8 @@ There's a misconception that 1.0 means "done, just unpolished". But Rust 1.0 suf
 
 Start by adding sections to focus the efforts. Try to keep criticisms topic-based rather than feature-based: for example, instead of having a section for "why the lack of higher-kinded types sucks", have "why collections suck" and "why error handling sucks" and talk about HKT in each as needed.
 
+Also this isn't going to become a blog post as-is or anything, don't fret about editing or perfect wording. For now this is just to collect material in a single place.
+
 # Why error handling sucks
 
 # Why collections suck
