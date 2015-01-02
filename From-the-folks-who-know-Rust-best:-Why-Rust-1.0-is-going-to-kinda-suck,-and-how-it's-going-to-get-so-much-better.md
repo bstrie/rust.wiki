@@ -6,9 +6,9 @@ Start by adding sections to focus the efforts. Try to keep criticisms topic-base
 
 Also this isn't going to become a blog post as-is or anything, don't fret about editing or perfect wording. For now this is just to collect material in a single place.
 
-# Why error handling sucks
+# Why error handling is rather less than optimal at the moment
 
-# Why collections suck
+# Why collections could stand some brisk polishing to really bring out that opulent shine
 
 ## There will be no generic traits for working with collections 
 
@@ -42,4 +42,4 @@ That said, for some simple use-cases you can make a new-type wrapper to change t
 
 The way iterators work makes this [basically impossible](http://cglab.ca/~abeinges/blah/rust-lifetimes-and-collections/). We need a different kind of iteration to support this, and it won't be ready for 1.0. [collect-rs has some experimental support in the form of Cursors](http://gankro.github.io/collect-rs/collect/proto/dlist/struct.Cursor.html).
 
-# Why I/O sucks
+# Why I/O, I politely submit, is somewhat dispossessed of the sophistication becoming of proper society
