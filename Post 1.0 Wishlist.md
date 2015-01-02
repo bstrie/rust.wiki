@@ -1,5 +1,7 @@
 # HELLO INTERNET! THIS PAGE IS A WORK IN PROGRESS! PLEASE COME BACK WHEN IT'S DONE! UNTIL THEN, TAKE NOTHING AT FACE VALUE AND TRUST NOTHING WRITTEN HERE :)
 
+**Alternate title: Recognized pain points in Rust 1.0 that will be addressed backwards-compatibly in future releases**
+
 There's a misconception that 1.0 will be the last word for Rust.  Rust 1.0 is ready for general use, but by no means going to stop moving forward. With the [train release process](http://blog.rust-lang.org/2014/12/12/1.0-Timeline.html), Rust will also continue to improve while still guaranteeing stability.
 
 Let's use this page as a place to capture some of the issues we would like to see addressed post-1.0. Instead of waiting for the bloodthirsty internet to tear us to pieces, let's try to capture some informed feedback here, while reassuring people that this isn't the final state of the language and that open issues will get addressed. We can use this page to describe gaps and pain points we hit in the language today, as a way to help guide the planning and prioritization for the future of Rust.
