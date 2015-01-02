@@ -1,4 +1,4 @@
-HELLO INTERNET! THIS PAGE IS A WORK IN PROGRESS! PLEASE COME BACK WHEN IT'S DONE! UNTIL THEN, TAKE NOTHING AT FACE VALUE :)
+# HELLO INTERNET! THIS PAGE IS A WORK IN PROGRESS! PLEASE COME BACK WHEN IT'S DONE! UNTIL THEN, TAKE NOTHING AT FACE VALUE AND TRUST NOTHING WRITTEN HERE :)
 
 There's a misconception that 1.0 means "done, just unpolished". But Rust 1.0 suffers from a lack of many features (non-lexical borrows, associated constants, anonymized return types, guaranteed tail-call elimination, SIMD, etc.) that will temporarily make things far more painful than they need to be. Instead of waiting for the bloodthirsty internet to tear us to pieces, let's tear ourselves to pieces in the most informed way possible, while reassuring people that this isn't the final state of the language and that things are going to get better).
 
